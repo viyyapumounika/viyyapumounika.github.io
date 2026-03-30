@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mounika | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="./styles/portfolio.css">
+
+    <!-- FONT AWESOME -->
+    <!-- <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> -->
+    <style>@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    display:flex;
+    background:#0f172a;
+    color:white;
+}
+
+/* SIDEBAR */
+.sidebar{
+    width:260px;
+    height:100vh;
+    background:#111827;
+    position:fixed;
+    left:0;
+    top:0;
+    padding:30px 20px;
+    text-align:center;
+}
+.sidebar{
+    background: linear-gradient(180deg, #141e30, #243b55);
+}
+.sidebar{
+    width:300px;
+}
+
+
+.sidebar img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    /* object-fit:cover; */
+    border:4px solid #00f5ff;
+    box-shadow:0 0 20px #00f5ff;
+}
+
+.sidebar h2{
+    margin-top:15px;
+}
+
+.sidebar p{
+    font-size:14px;
+    color:#aaa;
+    margin-bottom:20px;
+}
+
+.sidebar ul{
+    list-style:none;
+    margin:20px 0;
+}
+
+.sidebar ul li{
+    margin:15px 0;
+}
+
+.sidebar ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+.sidebar ul li a:hover{
+    color:#00f5ff;
+}
+
+.social{
+    margin-top:20px;
+}
+
+.social a{
+    margin:0 8px;
+    color:white;
+    font-size:18px;
+    transition:0.3s;
+}
+
+.social a:hover{
+    color:#00f5ff;
+}
+
+.download-btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:8px 15px;
+    background:#00f5ff;
+    color:black;
+    text-decoration:none;
+    border-radius:20px;
+    font-size:14px;
+}
+
+/* MAIN CONTENT */
+.main{
+    margin-left:260px;
+    padding:90px;
+    width:100%;
+}
+
+section{
+    margin-bottom:80px;
+}
+
+h1 span{
+    color:#00f5ff;
+}
+
+h2{
+    margin-bottom:20px;
+    color:#00f5ff;
+}
+
+/* .card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+} */
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(2, 1fr);
+    gap:25px;
+}
+/* .card{
+    background:#1f2937;
+    padding:25px;
+    border-radius:12px;
+    transition:0.3s;
+    min-height:220px;
+} */
+
+/* .card{
+    background:#1f2937;
+    padding:20px;
+    border-radius:10px;
+    transition:0.3s;
+} */
+.card{
+    background:#1f2937;
+    padding:25px;
+    border-radius:12px;
+    transition:0.3s;
+    border-left:5px solid #00f5ff;
+}
+.card h3{
+    font-size:20px;
+    margin-bottom:10px;
+    padding-bottom:8px;
+    border-bottom:2px solid #00f5ff;
+    color:#00f5ff;
+}
+.card p{
+    font-size:15px;
+    line-height:1.6;
+    color:#d1d5db;
+}
+
+
+.card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 0 15px rgba(0,245,255,0.4);
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 20px #00f5ff;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .sidebar{
+        position:relative;
+        width:100%;
+        height:auto;
+    }
+
+    .main{
+        margin-left:0;
+    }
+
+    body{
+        flex-direction:column;
+    }
+}
+/* EDUCATION */
+.education-container{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    margin-top:20px;
+}
+
+.education-card{
+    background:#1f2937;
+    padding:20px;
+    border-left:5px solid #00f5ff;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.education-card:hover{
+    transform:translateX(10px);
+    box-shadow:0 0 20px #00f5ff;
+}
+
+.education-card h4{
+    margin-bottom:5px;
+    color:#00f5ff;
+}
+
+.education-card span{
+    font-size:14px;
+    color:#aaa;
+}
+@media(max-width:768px){
+    .card-container{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+    <img src="./assets/profile-image.jpeg" alt="profile">
+
+    <h2>Mounika</h2>
+    <p>Data Engineer</p>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#strengths">Strengths</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="social">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-github"></i></a>
+    </div>
+
+    <a href="./assets/Mounika_Kona_Fresher_Resume_Final.pdf" download class="download-btn">Download CV
+        <!-- <i class="fas fa-download"></i> Download CV -->
+    </a>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main">
+
+    <section id="home">
+        <h1>Hello, I'm <span>Mounika</span></h1>
+        <h3>M.Sc Graduate | Azure Data Engineer</h3>
+        <p>
+            Passionate about Data Engineering and Frontend Development.
+            Skilled in Azure Data Factory, SQL, Python and building responsive web apps.
+        </p>
+    </section>
+    <section id="about">
+    <h2>About Me</h2>
+
+    <p>
+        I am a passionate and detail-oriented M.Sc (Computer Science) graduate 
+        from MVR Degree College, affiliated to Andhra University. 
+    </p><br>
+
+    <p>
+        I have hands-on experience working with Azure Data Factory, ADLS Gen2, 
+        Azure SQL, and Databricks (PySpark basics). I enjoy transforming raw data 
+        into meaningful insights and building efficient ETL processes.
+    </p><br>
+
+    <p>
+        Along with Data Engineering, I have an interest in Frontend Development 
+        and enjoy creating responsive and visually appealing web applications 
+        using HTML and CSS.
+    </p><br>
+
+    <p>
+        I am a quick learner, problem solver, and self-motivated individual 
+        looking for opportunities to grow in the field of Data Engineering 
+        and Cloud Technologies.
+    </p><br>
+
+</section>
+
+
+    <!-- <section id="about">
+        <h2>About Me</h2>
+        <p>
+            Entry-level Data Engineer with hands-on knowledge in Azure Data Factory,
+            ADLS Gen2, SQL Server and Databricks.
+        </p> -->
+
+        <!-- <h3>🎓 Education</h3>
+        <p><strong>M.Sc (Computer Science)</strong> – MVR Degree College (Affiliated to Andhra University)</p>
+        <p><strong>B.Sc (Computer Science)</strong> – MVR Degree College (Affiliated to Andhra University)</p> -->
+    </section>
+    <h3>🎓 Education</h3>
+
+<div class="education-container">
+
+    <div class="education-card">
+        <h4>M.Sc (Computer Science)</h4>
+        <p>MVR Degree College</p>
+        <span>Affiliated to Andhra University</span>
+    </div>
+
+    <div class="education-card">
+        <h4>B.Sc (Computer Science)</h4>
+        <p>MVR Degree College</p>
+        <span>Affiliated to Andhra University</span>
+    </div>
+
+</div><br><br>
+
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="card-container">
+            <div class="card">Azure Data Factory</div>
+            <div class="card">SQL</div>
+            <div class="card">Python</div>
+            <div class="card">HTML</div>
+            <div class="card">CSS</div>
+            <div class="card">Databricks</div>
+        </div>
+    </section>
+
+    <!-- <section id="projects">
+        <h2>Frontend Projects</h2>
+        <div class="card-container">
+            <div class="card">
+                <h3>Responsive Portfolio</h3>
+                <p>Personal portfolio built using HTML & CSS.</p>
+            </div>
+
+            <div class="card">
+                <h3>Registration Form</h3>
+                <p>Styled form with validation and responsive layout.</p>
+            </div>
+
+            <div class="card">
+                <h3>E-Commerce Landing Page</h3>
+                <p>Modern product page with hover effects and grid layout.</p>
+            </div>
+        </div>
+    </section> -->
+    <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="card-container">
+
+        <!-- AZURE PROJECT 1 -->
+        <div class="card">
+            <h3>Azure Data Ingestion Pipeline</h3>
+            <p>
+                Designed an end-to-end ETL pipeline using Azure Data Factory 
+                to ingest CSV files into ADLS Gen2 and load them into 
+                Azure SQL Database using Copy Activity and parameterization.
+            </p>
+            <p><strong>Tools:</strong> ADF, ADLS Gen2, Azure SQL</p>
+        </div>
+
+        <!-- AZURE PROJECT 2 -->
+        <div class="card">
+            <h3>Data Transformation using Databricks</h3>
+            <p>
+                Used Azure Databricks (PySpark) to clean, transform and 
+                aggregate raw datasets. Implemented joins, filters, groupBy 
+                operations and stored processed data into ADLS.
+            </p>
+            <p><strong>Tools:</strong> Databricks, PySpark, ADLS</p>
+        </div>
+
+        <!-- AZURE PROJECT 3 -->
+        <div class="card">
+            <h3>SQL Data Validation & Reporting</h3>
+            <p>
+                Performed data quality validation using SQL queries 
+                including null checks, duplicate detection, row count 
+                verification and aggregation validation for reporting.
+            </p>
+            <p><strong>Tools:</strong> MS SQL Server, Azure SQL</p>
+        </div>
+
+        <!-- FRONTEND PROJECT 1 -->
+        <div class="card">
+            <h3>Responsive Portfolio Website</h3>
+            <p>
+                Developed a fully responsive personal portfolio using 
+                HTML and CSS with sidebar navigation and smooth scrolling.
+            </p>
+            <p><strong>Tools:</strong> HTML, CSS</p>
+        </div>
+
+        <!-- FRONTEND PROJECT 2 -->
+        <div class="card">
+            <h3>E-Commerce Landing Page</h3>
+            <p>
+                Built a modern product landing page using Flexbox and Grid 
+                layout with hover effects and mobile responsiveness.
+            </p>
+            <p><strong>Tools:</strong> HTML, CSS</p>
+        </div>
+
+    </div>
+</section>
+
+
+    <section id="strengths">
+        <h2>Strengths</h2>
+        <ul>
+            <li>✔ Quick Learner</li>
+            <li>✔ Logical Thinking</li>
+            <li>✔ Problem Solving Skills</li>
+            <li>✔ Team Player</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: viyyapumounika1797@gmail.com</p>
+        <p>Phone: +91 8328384572</p>
+        <p>Location: Andhra Pradesh, India</p>
+    </section>
+
+</div>
+
+</body>
+</html>
